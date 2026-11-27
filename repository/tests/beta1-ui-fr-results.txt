@@ -1,7 +1,0 @@
-PASS French locale detection and static labels
-PASS French search, edit, selection and unchanged user-entered Unicode
-PASS French destructive warning, cancellation, deletion and canonical persisted status
-PASS French recovery against canonical receipt
-PASS French folder search, creation and Unicode preservation
-PASS searchable French integrated Help
-PASS French overview at three viewport sizes

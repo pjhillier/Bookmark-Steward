@@ -1,1 +1,0 @@
-PASS meta CSP in Chromium renderer blocks inline script, external image and fetch; not native extension enforcement
