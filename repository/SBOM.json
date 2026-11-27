@@ -1,0 +1,35 @@
+{
+  "name": "Bookmark Steward Browser Edition",
+  "version": "1.0.0-beta.1",
+  "supplier": "Hillier Information Protection Solutions Inc.",
+  "format": "project component inventory (not a standardized SBOM)",
+  "runtime_dependencies_bundled": [],
+  "external_runtime": [
+    "compatible Chromium-based browser and native Web APIs"
+  ],
+  "development_test_tools": [
+    "Node.js",
+    "Python",
+    "Playwright",
+    "Chromium"
+  ],
+  "license": "Pending publisher decision",
+  "packaged_files_sha256": {
+    "COMMENCER-ICI.md": "64daff9e5f121e98b6f7bcdf5b084d7f520d6b6ce926304c0639c8d6fd80d29b",
+    "START-HERE.md": "4773ead581e2a53fcb0415cb258f9a3beb1acf6a3ad456a6ce6b48756cdee2a9",
+    "_locales/en/messages.json": "c788619d44c099168bc62e3b5311cecb46116e75d0ceff9f26463ab5dabfdd32",
+    "_locales/fr/messages.json": "22c8cd34937ccff0c86e06dc444c669e13ad9b3c1b4b016309da00bfa9611cf8",
+    "app.js": "02be87fe080be57867c773c1cfdc2d1b72a0fa564c16cb94ac2219c2a2620c55",
+    "engine.js": "cfc5bb133a9c70f8805ca760547980583c792983221482b103a89a0ce69554d8",
+    "i18n.js": "41117c89ef3fd1ca455044b9fe9bb4ff63f8f16257f53a7d7ffb987614707d85",
+    "icons/128.png": "0a637131fc178e070efd1cb212f9cefba5af1d41341dc13bef7cf7584a383da5",
+    "icons/16.png": "e4cea9a81a8aacb137b046fd64cd5edfb3eaf27c99b6e228c43a8dbf21a0cca0",
+    "icons/32.png": "d67a2f8e2f172d4ff03d13b4371d70b77552afd7df64315740fb2a321ee30e1d",
+    "icons/48.png": "30e0e38cf74ee2fabd9299fbc602ed96b0701d00229e932f913e3a03b87b204c",
+    "index.html": "8e4b0f181497e77651bc1b6ff645d2cbadc8e76db8622841f80d704b523b2e86",
+    "launch.js": "b54d092be17ea572323fc64bdb15a213ee64f5ddebefdfbcca6760eb2897e652",
+    "manifest.json": "956d34ca0b6bf0995e694fe1d387b8bb0493ae9d2f64e0dcc0a7193039fbee04",
+    "store.js": "c28a93f5a4e42083af4370596491534cd6a1148f3aef1d3dc151bc0b8726e44d",
+    "style.css": "6691d583b56b15dc554c563727593ba8ea87c8985f8b19d1fedf2c89a23df463"
+  }
+}

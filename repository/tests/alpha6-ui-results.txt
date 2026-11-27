@@ -1,0 +1,25 @@
+PASS cross-page selection and hidden-selection safety
+PASS duplicate preview, cancellation, verified backup, 500 removals, account scope preserved
+PASS restore removed web bookmarks via verified snapshot
+PASS selected group and one-copy test
+PASS edit and move
+PASS create, folder creation, protection, ordinary deletion
+PASS external change invalidation and Help
+PASS failed backup prevents deletion
+PASS cooperative stop with outstanding requests and partial receipt
+PASS replicated folder review (no writes)
+PASS duplicate-group selection across pages
+PASS folder create, rename, move, protection, empty deletion and restoration
+PASS nonempty folder deletion blocked; inherited protection blocks bookmark deletion
+PASS expandable tree, subtree move and cycle/scope exclusion
+PASS replicated sibling tree removal, cancellation and retained copy
+PASS complete hierarchical restore
+PASS bulk empty hierarchy cleanup and restoration
+PASS merge moves all children, preserves IDs and removes empty source
+PASS folder search, reveal, expand/collapse, display-only sorting
+PASS unsupported URL exclusion and explicit manual deletion warning
+PASS main Folders dropdown, empty folders, no results, safe selection and direct reveal
+PASS hostile folder title rendered as text and parent-path search
+PASS dynamic dashboard recommendation when duplicates are absent
+PASS incompatible storage blocks automatic cleanup and empty folder removal
+PASS basic keyboard focus, F1 and overview at three viewport sizes
