@@ -13,9 +13,10 @@
     "Playwright",
     "Chromium"
   ],
-  "license": "Pending publisher decision",
+  "license": "MIT",
   "packaged_files_sha256": {
     "COMMENCER-ICI.md": "64daff9e5f121e98b6f7bcdf5b084d7f520d6b6ce926304c0639c8d6fd80d29b",
+    "LICENSE": "b973b0a132c2912d09f5ab967889c6ab5e50dcda6fbdf6823fe920f8a8d60b33",
     "START-HERE.md": "4773ead581e2a53fcb0415cb258f9a3beb1acf6a3ad456a6ce6b48756cdee2a9",
     "_locales/en/messages.json": "c788619d44c099168bc62e3b5311cecb46116e75d0ceff9f26463ab5dabfdd32",
     "_locales/fr/messages.json": "22c8cd34937ccff0c86e06dc444c669e13ad9b3c1b4b016309da00bfa9611cf8",

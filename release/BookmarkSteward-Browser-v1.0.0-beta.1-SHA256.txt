@@ -1,1 +1,1 @@
-dbfe8a95baa9958cf20a73fedfe999fad4fcc6dc459100fc23fc802bd8ea34b6  BookmarkSteward-Browser-v1.0.0-beta.1.zip
+408bf98c8c63e43c0de568262705b6dedbb8d1b0a7cf6ebeffb0a3a565e7b6c9  BookmarkSteward-Browser-v1.0.0-beta.1.zip

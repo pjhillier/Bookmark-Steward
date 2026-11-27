@@ -54,4 +54,4 @@ Les changements associés au compte peuvent se synchroniser sur d’autres appar
 Consultez la [politique de sécurité](SECURITY.md), l’[avis de confidentialité](PRIVACY.md) et le [rapport d’essais](docs/QA-BETA.1.md). La distribution par les boutiques n’est pas encore approuvée.
 
 ## Source and licensing / Code source et licence
-The publisher's final open-source licence decision remains pending. Publicly viewable source is not automatically open-source licensed. / La décision finale de l’éditeur concernant la licence libre reste en suspens. Un code source public n’est pas automatiquement sous licence libre.
+Bookmark Steward is released under the [MIT License](LICENSE). Copyright © 2026 Hillier Information Protection Solutions Inc. The licence permits use, modification and redistribution, including commercial use, subject to retaining the copyright and licence notices. / Bookmark Steward est distribué sous la [licence MIT](LICENSE). © 2026 Hillier Information Protection Solutions Inc. La licence autorise l’utilisation, la modification et la redistribution, y compris à des fins commerciales, sous réserve de conserver les avis de droit d’auteur et de licence.
